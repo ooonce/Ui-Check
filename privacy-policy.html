@@ -6,15 +6,12 @@
     <title>UI Check 隐私政策</title>
     <style>
       :root {
-        color-scheme: light;
         --bg: #f6f7fb;
         --card: #ffffff;
         --text: #1f2937;
         --muted: #667085;
         --line: #dbe2ea;
         --accent: #0f6cbd;
-        --accent-soft: #eaf3ff;
-        --shadow: 0 18px 48px rgba(15, 23, 42, 0.08);
       }
 
       * {
@@ -25,53 +22,32 @@
         margin: 0;
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
           "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-        background: linear-gradient(180deg, #f8fbff 0%, var(--bg) 100%);
+        background: var(--bg);
         color: var(--text);
-        line-height: 1.7;
+        line-height: 1.75;
       }
 
       .wrap {
-        max-width: 920px;
+        max-width: 820px;
         margin: 0 auto;
-        padding: 48px 20px 80px;
+        padding: 40px 20px 64px;
       }
 
-      .hero,
       .card {
         background: var(--card);
         border: 1px solid var(--line);
-        border-radius: 20px;
-        box-shadow: var(--shadow);
-      }
-
-      .hero {
-        padding: 36px 32px;
-        margin-bottom: 24px;
-      }
-
-      .badge {
-        display: inline-block;
-        margin-bottom: 14px;
-        padding: 6px 10px;
-        border-radius: 999px;
-        background: var(--accent-soft);
-        color: var(--accent);
-        font-size: 13px;
-        font-weight: 600;
-      }
-
-      h1,
-      h2 {
-        margin: 0 0 12px;
-        line-height: 1.25;
+        border-radius: 18px;
+        padding: 28px 24px;
       }
 
       h1 {
-        font-size: 34px;
+        margin: 0 0 12px;
+        font-size: 32px;
       }
 
       h2 {
-        font-size: 22px;
+        margin: 28px 0 10px;
+        font-size: 20px;
       }
 
       p,
@@ -83,204 +59,77 @@
         color: var(--muted);
       }
 
-      .card {
-        padding: 28px 28px 12px;
-        margin-bottom: 18px;
-      }
-
       ul {
-        margin: 12px 0 0;
+        margin: 10px 0 0;
         padding-left: 22px;
       }
 
-      a {
+      .note {
+        margin-top: 20px;
+        padding: 14px 16px;
+        border-radius: 12px;
+        background: #eef6ff;
         color: var(--accent);
-      }
-
-      .footer {
-        margin-top: 28px;
-        color: var(--muted);
-        font-size: 14px;
-      }
-
-      .statement {
-        padding: 16px 18px;
-        background: #fff8e8;
-        border: 1px solid #f2dd9b;
-        border-radius: 14px;
-      }
-
-      @media (max-width: 640px) {
-        .wrap {
-          padding: 24px 16px 48px;
-        }
-
-        .hero,
-        .card {
-          border-radius: 16px;
-        }
-
-        .hero,
-        .card {
-          padding-left: 20px;
-          padding-right: 20px;
-        }
-
-        h1 {
-          font-size: 28px;
-        }
-
-        h2 {
-          font-size: 20px;
-        }
       }
     </style>
   </head>
   <body>
     <main class="wrap">
-      <section class="hero">
-        <div class="badge">UI Check Privacy Policy</div>
+      <section class="card">
         <h1>UI Check 隐私政策</h1>
-        <p>
-          本隐私政策适用于 Chrome 扩展程序 <strong>UI Check</strong>（版本线
-          `a11` 及后续同类版本）。本扩展用于帮助设计师和前端在网页中进行颜色检查、
-          token 预览、截图留底与本地导出。
-        </p>
-        <p class="muted">
-          生效日期：2026-05-11<br />
-          联系方式：请替换为你的联系邮箱，例如
-          <code>your-email@example.com</code>
-        </p>
-      </section>
+        <p class="muted">生效日期：2026-05-11</p>
 
-      <section class="card">
-        <h2>1. 我们处理哪些信息</h2>
         <p>
-          UI Check 不要求用户注册账号，也不会要求用户提交姓名、手机号、邮箱、
-          身份证号、支付信息等个人身份信息。
+          UI Check 是一款用于网页 UI 检查的 Chrome 扩展，主要用于颜色检查、样式预览、
+          截图留底以及本地导出。
         </p>
-        <p>在用户主动使用扩展功能时，扩展可能会处理以下与当前网页相关的信息：</p>
+
+        <h2>我们会处理哪些信息</h2>
+        <p>在用户主动使用扩展功能时，UI Check 可能会处理以下信息：</p>
         <ul>
-          <li>当前标签页的网址（URL），用于展示当前检查页面并绑定当前 tab 的状态。</li>
-          <li>当前网页中的页面元素、样式信息和样式表文本，用于识别颜色属性与颜色 token。</li>
-          <li>用户主动选择的页面元素及其相关颜色属性，用于预览修改和生成检查结果。</li>
-          <li>用户主动触发生成的截图图像，用于留底、复制或下载到本地。</li>
-          <li>用户主动复制的截图或说明文本，用于写入系统剪贴板。</li>
+          <li>当前网页的网址。</li>
+          <li>当前网页中的元素、样式信息和样式表内容。</li>
+          <li>用户主动选择的页面元素及相关颜色属性。</li>
+          <li>用户主动生成、复制或下载的截图和说明文本。</li>
         </ul>
-      </section>
 
-      <section class="card">
-        <h2>2. 这些信息如何被使用</h2>
-        <p>上述信息仅用于实现 UI Check 向用户明确提供的功能，包括：</p>
+        <h2>这些信息如何使用</h2>
+        <p>这些信息仅用于实现扩展本身的功能，包括：</p>
         <ul>
-          <li>在当前网页中打开检查浮层并高亮用户选中的目标元素。</li>
-          <li>读取当前页面中与颜色相关的 CSS token，支持搜索、选择和预览。</li>
-          <li>生成包含标注与说明的检查截图。</li>
-          <li>按用户要求将截图或说明复制到剪贴板。</li>
-          <li>按用户要求将截图下载到本地设备。</li>
+          <li>识别和高亮用户选中的页面元素。</li>
+          <li>读取当前页面中的颜色 token 并支持预览修改。</li>
+          <li>生成检查截图，并按用户要求复制或下载到本地。</li>
         </ul>
-        <p>
-          我们不会将这些信息用于广告投放、画像分析、跨站跟踪、行为营销或任何与 UI
-          Check 核心功能无关的用途。
-        </p>
-      </section>
 
-      <section class="card">
-        <h2>3. 数据是否会发送到开发者服务器</h2>
+        <h2>数据是否上传</h2>
         <p>
-          不会。UI Check 不会将上述网页内容、截图、URL、颜色 token、用户操作记录
-          或个人信息上传到开发者服务器，也不提供账号系统、云同步、远程数据库、
-          分析埋点或广告 SDK。
+          UI Check 不会将网页内容、截图、URL、样式信息或用户操作记录上传到开发者服务器，
+          也不提供账号系统、云同步、广告投放或统计埋点服务。
         </p>
-        <p>
-          扩展在部分场景下会读取当前网页已经引用的样式表文本，用于解析颜色 token。
-          这些请求仅针对当前页面本身依赖的样式资源，并仅用于完成功能所需的样式分析。
-          扩展不会利用这些请求向开发者服务器回传用户数据。
-        </p>
-      </section>
 
-      <section class="card">
-        <h2>4. 数据存储与保留</h2>
+        <h2>数据共享</h2>
         <p>
-          UI Check 主要在用户本地浏览器上下文中处理数据。截图预览、当前选中元素、
-          当前页面 token 列表等信息仅用于当前使用过程中的界面交互。
+          我们不会出售、出租或向第三方共享用户数据，除非法律法规要求或为保护用户、
+          公众及开发者合法权益所必需。
         </p>
+
+        <h2>权限说明</h2>
         <ul>
-          <li>若用户未主动下载截图，截图不会被上传到开发者服务器。</li>
-          <li>若用户主动下载截图，文件将仅保存到用户自己的本地设备。</li>
-          <li>若用户主动复制截图或文本，相关内容将仅写入用户自己的系统剪贴板。</li>
+          <li><strong>activeTab</strong>：用于访问用户当前操作的网页。</li>
+          <li><strong>scripting</strong>：用于在当前网页中运行扩展功能。</li>
+          <li><strong>tabs</strong>：用于识别当前标签页并执行对应操作。</li>
+          <li><strong>clipboardWrite</strong>：用于在用户主动操作时复制截图或文本。</li>
+          <li><strong>downloads</strong>：用于在用户主动操作时下载截图。</li>
+          <li><strong>host permissions</strong>：用于在网页中运行检查功能并读取当前页面样式资源。</li>
         </ul>
-      </section>
 
-      <section class="card">
-        <h2>5. 数据共享</h2>
-        <p>
-          我们不会出售、出租或向第三方共享 UI Check 处理的用户数据，除非：
-        </p>
-        <ul>
-          <li>法律法规要求，或为响应具有法律效力的政府要求；</li>
-          <li>为保护用户、公众或开发者的合法权益所必需。</li>
-        </ul>
-        <p>
-          截至本政策生效日期，UI Check 不会将用户数据共享给广告平台、数据经纪商或分析服务商。
-        </p>
-      </section>
+        <h2>联系我们</h2>
+        <p>如对本隐私政策有任何疑问，请联系：24ones@gmail.com</p>
 
-      <section class="card">
-        <h2>6. 权限使用说明</h2>
-        <p>UI Check 申请的主要权限及用途如下：</p>
-        <ul>
-          <li><strong>activeTab</strong>：仅在用户主动点击扩展时访问当前标签页。</li>
-          <li><strong>scripting</strong>：在当前页面注入扩展自身脚本与样式，以提供检查界面和交互能力。</li>
-          <li><strong>tabs</strong>：识别当前活动标签页并完成当前 tab 相关的功能调用。</li>
-          <li><strong>clipboardWrite</strong>：在用户主动点击复制时写入截图或说明文本到剪贴板。</li>
-          <li><strong>downloads</strong>：在用户主动点击保存时将截图下载到本地。</li>
-          <li><strong>host permissions</strong>：在用户打开的网页中运行扩展功能，并读取当前页面依赖的样式资源以解析颜色 token。</li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>7. 儿童隐私</h2>
-        <p>
-          UI Check 并非面向儿童设计，也不会有意收集儿童个人信息。
-        </p>
-      </section>
-
-      <section class="card">
-        <h2>8. 本政策的更新</h2>
-        <p>
-          我们可能会根据产品功能变化、监管要求或审核要求更新本隐私政策。更新后的版本将发布在相同页面，并以页面显示的生效日期为准。
-        </p>
-      </section>
-
-      <section class="card">
-        <h2>9. 联系我们</h2>
-        <p>
-          如果你对本隐私政策或 UI Check 的数据处理方式有任何疑问，请通过以下方式联系我们：
-        </p>
-        <p>
-          邮箱：<code>your-email@example.com</code><br />
-          请在发布前将本页中的联系邮箱替换为你的真实联系邮箱。
-        </p>
-      </section>
-
-      <section class="card">
-        <h2>10. Chrome Web Store Limited Use 声明</h2>
-        <div class="statement">
-          The use of information received from Chrome extension permissions will
-          adhere to the Chrome Web Store User Data Policy, including the Limited
-          Use requirements.
+        <div class="note">
+          我们通过 Chrome 扩展权限获得的信息，仅用于提供 UI Check 已明确说明的功能，并遵守 Chrome Web Store User Data Policy 及 Limited Use 要求。
         </div>
-        <p>
-          我们通过 Chrome 扩展权限获得的信息，仅用于向用户提供 UI Check
-          已明确说明的网页检查功能，并遵守 Chrome Web Store User Data Policy
-          及其 Limited Use 要求。
-        </p>
       </section>
-
-      <p class="footer">
-        使用说明：你可以直接把这个 HTML 文件上传到 GitHub Pages、自己的网站，或任何可公开访问的 HTTPS 静态页面，然后把对应网址填到 Chrome Web Store 的“隐私政策网址”字段中。
-      </p>
     </main>
   </body>
   </html>
